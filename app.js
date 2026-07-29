@@ -2,24 +2,28 @@
 const animals = [
   { name: 'elephant', facts: [
     'Elephants are the largest land animals on Earth.',
-    'They have excellent memory and strong social bonds.'
+    'African elephants can use their trunks to drink, touch, and pick up objects.'
   ], questions:[{q:'Which sense is especially strong in elephants?', choices:['Taste','Smell','Hearing','Vision'], a:'Smell'}]},
   { name: 'dolphin', facts: [
-    'Dolphins are highly intelligent marine mammals.',
-    'They use echolocation to find food and navigate.'
+    'Dolphins are highly intelligent marine mammals found in oceans around the world.',
+    'They use echolocation to find food and navigate under water.'
   ], questions:[{q:'What do dolphins use to locate objects?', choices:['Echolocation','Infrared vision','Magnetoreception','Sonar plants'], a:'Echolocation'}]},
   { name: 'owl', facts: [
-    'Owls are nocturnal birds with excellent night vision.',
-    'They can rotate their heads up to 270 degrees.'
+    'Owls are nocturnal birds with excellent night vision and silent flight.',
+    'They can rotate their heads up to 270 degrees without moving their body.'
   ], questions:[{q:'When are most owls active?', choices:['Daytime','Nighttime','Twilight only','All day'], a:'Nighttime'}]},
-  { name: 'bee', facts: [
-    'Bees pollinate many of the crops we eat.',
-    'Honey bees communicate by dancing.'
-  ], questions:[{q:'What do bees collect from flowers?', choices:['Nectar','Leaves','Seeds','Soil'], a:'Nectar'}]},
-  { name: 'kangaroo', facts: [
-    'Kangaroos are marsupials native to Australia.',
-    'Females carry babies in a pouch called a marsupium.'
-  ], questions:[{q:'Where are kangaroos native to?', choices:['Africa','Australia','Asia','Europe'], a:'Australia'}]}
+  { name: 'panda', facts: [
+    'Giant pandas live in the bamboo forests of China and eat mostly bamboo.',
+    'Pandas have a special thumb-like bone to help them grasp bamboo.'
+  ], questions:[{q:'What is the main food of giant pandas?', choices:['Fish','Bamboo','Seeds','Fruit'], a:'Bamboo'}]},
+  { name: 'penguin', facts: [
+    'Penguins are flightless birds adapted to cold ocean life, especially in the Southern Hemisphere.',
+    'They swim with their wings acting like flippers.'
+  ], questions:[{q:'Where do most penguins live?', choices:['Arctic','Antarctic','Desert','Forest'], a:'Antarctic'}]},
+  { name: 'tiger', facts: [
+    'Tigers are powerful big cats native to Asia.',
+    'Each tiger has a unique pattern of stripes, like a fingerprint.'
+  ], questions:[{q:'Which continent are tigers native to?', choices:['Africa','Asia','Europe','South America'], a:'Asia'}]}
 ];
 
 const chatEl = document.getElementById('chat');
@@ -117,5 +121,4 @@ quizBtn.addEventListener('click', ()=>{ startQuiz(); });
 inputEl.addEventListener('keydown', (e)=>{ if(e.key==='Enter'){ sendBtn.click(); } });
 
 // seed a welcome message
-appendMessage('bot', 'Hello — I am Animal Chat. Ask about animals or press "Teach me" or "Quiz me".');  
-          
+appendMessage('bot', 'Welcome to the globe-trotting animal chat box! Ask about creatures from every continent, or press "Teach me" to begin learning.');
