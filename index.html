@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Animal Chat Box</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>🌿 Animal Chat Box 🌿</h1>
+      <p class="subtitle">Ask about animals, learn facts, or take a quick quiz.</p>
+    </header>
+
+    <div class="jungle-container">
+      <div class="vine vine-left"></div>
+      <div class="vine vine-right"></div>
+      <div class="leaves-top">
+        <span class="leaf">🍃</span>
+        <span class="leaf">🍂</span>
+        <span class="leaf">🍃</span>
+        <span class="leaf">🌿</span>
+        <span class="leaf">🍂</span>
+        <span class="leaf">🍃</span>
+      </div>
+      <section id="chat" class="chat" aria-live="polite"></section>
+      <div class="leaves-bottom">
+        <span class="leaf">🍃</span>
+        <span class="leaf">🌿</span>
+        <span class="leaf">🍂</span>
+        <span class="leaf">🍃</span>
+        <span class="leaf">🌿</span>
+        <span class="leaf">🍂</span>
+      </div>
+    </div>
+
+    <form id="controls" class="controls" onsubmit="return false;">
+      <input id="input" placeholder="Ask me about an animal (e.g. 'Tell me about dolphins')" autocomplete="off" />
+      <div class="buttons">
+        <button id="send">Send</button>
+        <button id="teach" type="button">Teach me</button>
+        <button id="quiz" type="button">Quiz me</button>
+      </div>
+    </form>
+
+    <footer class="footer">Local demo — works offline, no external services.</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
